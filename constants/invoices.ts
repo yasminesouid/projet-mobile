@@ -1,0 +1,173 @@
+// Centralized invoice data used across the app
+export interface Invoice {
+  id: string;
+  invoiceNumber: string;
+  date: string;
+  amount: number;
+  status: "Paid" | "Overdue" | "Pending";
+  total: number;
+}
+
+export const INVOICES: Invoice[] = [
+  {
+    id: "1",
+    invoiceNumber: "INV-0001",
+    date: "2023-01-15",
+    amount: 20.0,
+    status: "Paid",
+    total: 340.0,
+  },
+  {
+    id: "2",
+    invoiceNumber: "INV-0002",
+    date: "2023-01-22",
+    amount: 20.0,
+    status: "Paid",
+    total: 450.0,
+  },
+  {
+    id: "3",
+    invoiceNumber: "INV-0003",
+    date: "2023-02-05",
+    amount: 20.0,
+    status: "Paid",
+    total: 280.0,
+  },
+  {
+    id: "4",
+    invoiceNumber: "INV-0004",
+    date: "2023-02-14",
+    amount: 30.0,
+    status: "Overdue",
+    total: 560.0,
+  },
+  {
+    id: "5",
+    invoiceNumber: "INV-0005",
+    date: "2023-02-28",
+    amount: 25.0,
+    status: "Paid",
+    total: 390.0,
+  },
+  {
+    id: "6",
+    invoiceNumber: "INV-0006",
+    date: "2023-03-08",
+    amount: 35.0,
+    status: "Paid",
+    total: 520.0,
+  },
+  {
+    id: "7",
+    invoiceNumber: "INV-0007",
+    date: "2023-03-15",
+    amount: 40.0,
+    status: "Pending",
+    total: 680.0,
+  },
+  {
+    id: "8",
+    invoiceNumber: "INV-0008",
+    date: "2023-03-22",
+    amount: 22.0,
+    status: "Paid",
+    total: 310.0,
+  },
+  {
+    id: "9",
+    invoiceNumber: "INV-0009",
+    date: "2023-04-03",
+    amount: 28.0,
+    status: "Paid",
+    total: 420.0,
+  },
+  {
+    id: "10",
+    invoiceNumber: "INV-0010",
+    date: "2023-04-12",
+    amount: 33.0,
+    status: "Overdue",
+    total: 495.0,
+  },
+  {
+    id: "11",
+    invoiceNumber: "INV-0011",
+    date: "2023-04-18",
+    amount: 45.0,
+    status: "Paid",
+    total: 720.0,
+  },
+  {
+    id: "12",
+    invoiceNumber: "INV-0012",
+    date: "2023-05-05",
+    amount: 26.0,
+    status: "Pending",
+    total: 380.0,
+  },
+  {
+    id: "13",
+    invoiceNumber: "INV-0013",
+    date: "2023-05-16",
+    amount: 38.0,
+    status: "Paid",
+    total: 590.0,
+  },
+  {
+    id: "14",
+    invoiceNumber: "INV-0014",
+    date: "2023-05-25",
+    amount: 42.0,
+    status: "Paid",
+    total: 650.0,
+  },
+  {
+    id: "15",
+    invoiceNumber: "INV-0015",
+    date: "2023-06-07",
+    amount: 29.0,
+    status: "Overdue",
+    total: 435.0,
+  },
+  {
+    id: "16",
+    invoiceNumber: "INV-0016",
+    date: "2023-06-14",
+    amount: 31.0,
+    status: "Paid",
+    total: 470.0,
+  },
+  {
+    id: "17",
+    invoiceNumber: "INV-0017",
+    date: "2023-06-22",
+    amount: 37.0,
+    status: "Pending",
+    total: 555.0,
+  },
+  {
+    id: "18",
+    invoiceNumber: "INV-0018",
+    date: "2023-07-03",
+    amount: 44.0,
+    status: "Paid",
+    total: 690.0,
+  },
+  {
+    id: "19",
+    invoiceNumber: "INV-0019",
+    date: "2023-07-15",
+    amount: 27.0,
+    status: "Paid",
+    total: 405.0,
+  },
+  {
+    id: "20",
+    invoiceNumber: "INV-0020",
+    date: "2023-07-28",
+    amount: 50.0,
+    status: "Pending",
+    total: 800.0,
+  },
+];
+
